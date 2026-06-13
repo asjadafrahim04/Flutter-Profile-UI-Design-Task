@@ -61,12 +61,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     backgroundColor: Colors.white,
                     child: CircleAvatar(
                       radius: 44,
-                      backgroundColor: Colors.indigo.shade100,
-                      child: const Icon(
-                        Icons.person,
-                        size: 50,
-                        color: Colors.indigo,
-                      ),
+                      backgroundImage: const AssetImage('assets/profile.jpg'),
                     ),
                   ),
                 ),
